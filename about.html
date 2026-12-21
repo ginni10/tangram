@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tangram — About</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenuto">Vai al contenuto principale</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="home.html">tangram<span class="brand__tm">™</span></a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="menu-overlay"
+          aria-label="Apri menu"
+        >
+          <span class="menu-toggle__lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <nav
+      id="menu-overlay"
+      class="nav-overlay"
+      data-menu-overlay
+      aria-label="Menu sezioni"
+      aria-hidden="true"
+    >
+      <svg class="nav-overlay__mark" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+        <rect x="2" y="2" width="12" height="16" fill="currentColor" />
+        <rect x="14" y="10" width="12" height="16" fill="currentColor" />
+        <rect x="8" y="8" width="12" height="12" fill="#FFFFFF" />
+      </svg>
+
+      <ul class="nav-overlay__list">
+        <li><a class="nav-overlay__link" href="about.html" aria-current="page">About</a></li>
+        <li><a class="nav-overlay__link" href="mixcloud.html">MixCloud</a></li>
+        <li><a class="nav-overlay__link" href="bar.html">B.A.R</a></li>
+        <li><a class="nav-overlay__link" href="eventi.html">Eventi</a></li>
+        <li><a class="nav-overlay__link" href="contatti.html">Contatti</a></li>
+      </ul>
+    </nav>
+
+    <main id="contenuto" class="container">
+      <h1>Il collettivo</h1>
+      <p>Presentazione di Tangram, della visione curatoriale e delle persone coinvolte.</p>
+
+      <section aria-labelledby="identita">
+        <h2 id="identita">Identità e suono</h2>
+        <p>Spazio per raccontare il progetto senza usare dati personali reali di terzi.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Tangram — Collettivo musicale.</p>
+      </div>
+    </footer>
+
+    <script src="menu.js" defer></script>
+  </body>
+</html>

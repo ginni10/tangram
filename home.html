@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tangram — Home</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="home-locked">
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="home.html">tangram<span class="brand__tm">™</span></a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="menu-overlay"
+          aria-label="Apri menu"
+        >
+          <span class="menu-toggle__lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <nav
+      id="menu-overlay"
+      class="nav-overlay"
+      data-menu-overlay
+      aria-label="Menu sezioni"
+      aria-hidden="true"
+    >
+      <svg class="nav-overlay__mark" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+        <rect x="2" y="2" width="12" height="16" fill="currentColor" />
+        <rect x="14" y="10" width="12" height="16" fill="currentColor" />
+        <rect x="8" y="8" width="12" height="12" fill="#FFFFFF" />
+      </svg>
+
+      <ul class="nav-overlay__list">
+        <li><a class="nav-overlay__link" href="about.html">About</a></li>
+        <li><a class="nav-overlay__link" href="mixcloud.html">MixCloud</a></li>
+        <li><a class="nav-overlay__link" href="bar.html">B.A.R</a></li>
+        <li><a class="nav-overlay__link" href="eventi.html">Eventi</a></li>
+        <li><a class="nav-overlay__link" href="contatti.html">Contatti</a></li>
+      </ul>
+    </nav>
+
+    <button
+      id="home-forma"
+      class="home-motion-logo"
+      type="button"
+      aria-label="Torna all'inizio"
+      hidden
+    >
+      <img
+        src=""
+        alt=""
+        class="home-motion-logo__img"
+        width="300"
+        height="300"
+        hidden
+      />
+    </button>
+
+    <main id="contenuto" class="home-deck" data-home-deck data-active-view="0">
+      <!-- Vista 0: forme 1..8 + logo.png -->
+      <section class="home-view home-view--logo" data-view="0" aria-label="Animazione logo Tangram">
+        <h1 class="sr-only">Tangram</h1>
+
+        <div class="sr-only" aria-hidden="true">
+          <img src="assets/home/forme/1.png" alt="" />
+          <img src="assets/home/forme/2.png" alt="" />
+          <img src="assets/home/forme/3.png" alt="" />
+          <img src="assets/home/forme/4.png" alt="" />
+          <img src="assets/home/forme/5.png" alt="" />
+          <img src="assets/home/forme/6.png" alt="" />
+          <img src="assets/home/forme/7.png" alt="" />
+          <img src="assets/home/forme/8.png" alt="" />
+          <img src="assets/home/forme/logo.png" alt="" />
+        </div>
+      </section>
+
+      <!-- Vista 1: carosello a tutto schermo -->
+      <section class="home-view home-view--gallery" data-view="1" aria-label="Galleria foto" hidden>
+        <div class="carousel" data-carousel tabindex="0">
+          <div class="carousel__viewport">
+            <ul class="carousel__track" data-carousel-track>
+              <li class="carousel__slide">
+                <img src="assets/home/gallery/1.png" alt="Foto 1 del collettivo Tangram" />
+              </li>
+              <li class="carousel__slide">
+                <img src="assets/home/gallery/2.png" alt="Foto 2 del collettivo Tangram" />
+              </li>
+              <li class="carousel__slide">
+                <img src="assets/home/gallery/3.png" alt="Foto 3 del collettivo Tangram" />
+              </li>
+              <li class="carousel__slide">
+                <img src="assets/home/gallery/4.png" alt="Foto 4 del collettivo Tangram" />
+              </li>
+            </ul>
+          </div>
+
+          <button
+            class="carousel__arrow carousel__arrow--prev"
+            type="button"
+            data-carousel-prev
+            aria-label="Foto precedente"
+            hidden
+          >
+            <span aria-hidden="true">←</span>
+          </button>
+
+          <button
+            class="carousel__arrow carousel__arrow--next"
+            type="button"
+            data-carousel-next
+            aria-label="Foto successiva"
+          >
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Vista 2: testo H2 + footer blu che compare scorrendo -->
+      <section class="home-view home-view--statement" data-view="2" aria-label="Dichiarazione Tangram" hidden>
+        <div class="home-statement__scroll">
+          <div class="home-statement__inner">
+            <h2 class="home-statement__title">
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
+            </h2>
+          </div>
+
+          <footer class="site-footer" aria-label="Footer Tangram">
+            <div class="site-footer__inner">
+              <a class="site-footer__logo" href="home.html" aria-label="Torna alla home">
+                <img src="assets/home/forme/logo.png" alt="Tangram" />
+              </a>
+
+              <nav class="site-footer__nav" aria-label="Link sezioni">
+                <ul class="site-footer__list">
+                  <li><a class="site-footer__link" href="about.html">About</a></li>
+                  <li><a class="site-footer__link" href="mixcloud.html">MixCloud</a></li>
+                  <li><a class="site-footer__link" href="bar.html">B.A.R</a></li>
+                  <li><a class="site-footer__link" href="eventi.html">Eventi</a></li>
+                  <li><a class="site-footer__link" href="contatti.html">Contatti</a></li>
+                </ul>
+              </nav>
+
+              <div class="site-footer__social">
+                <div class="site-footer__icons">
+                  <a href="open.spotify.com/user/31i3bnxxsjllb5f3bl5spyxu4oca?si=vfm9Hf09R2yVJVpaq_s1Fg" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
+                    <img src="assets/loghi/spotify.png" alt="Spotify" />
+                  </a>
+                  <a href="mixcloud.com/tangram_music" target="_blank" rel="noopener noreferrer" aria-label="MixCloud">
+                    <img src="assets/loghi/mixcloud.png" alt="MixCloud" />
+                  </a>
+                  <a href="https://www.instagram.com/tangram_music?lqvp=MWxkdHpzM3kxb3VmNQ== " target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <img src="assets/loghi/instagram.png" alt="Instagram" />
+                  </a>
+                </div>
+                <a class="site-footer__privacy" href="#privacy">privacy policy</a>
+              </div>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="menu.js" defer></script>
+    <script src="home.js" defer></script>
+    <script src="home-snap.js" defer></script>
+    <script src="carosello.js" defer></script>
+    <script src="cursor.js" defer></script>
+  </body>
+</html>
